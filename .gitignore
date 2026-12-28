@@ -1,28 +1,3 @@
-# Maven and Java build outputs
 target/
-*.class
-*.log
-
-# Eclipse workspace and generated project settings
-.metadata/
-.classpath
-.project
-.settings/
-.factorypath
-
-# Other local IDE/editor files
-.idea/
-*.iml
-.vscode/
-.zed/
-out/
-bin/
-
-# Operating system files
 .DS_Store
-Thumbs.db
-
-# Local environment overrides
-.env
-.env.*
-!.env.example
+*.class
