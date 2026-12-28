@@ -1,4 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<session version="1.0">
-<refactoring comment="Rename compilation unit &apos;com.jsp.di.Student.java&apos; to &apos;Company.java&apos;&#x0A;- Original project: &apos;4di-inject-value-map-setter&apos;&#x0A;- Original element: &apos;com.jsp.di.Student.java&apos;&#x0A;- Renamed element: &apos;com.jsp.di.Company.java&apos;" description="Rename compilation unit &apos;Student.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.jsp.di{Student.java" name="Company.java" references="false" stamp="1783113325830" version="1.0"/>
-</session>
